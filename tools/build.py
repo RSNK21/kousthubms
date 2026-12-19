@@ -81,7 +81,7 @@ def head(title, desc, page, og_img="assets/img/photos/tambura-portrait.jpg"):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/{og_img}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/tambura-k.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
@@ -107,7 +107,7 @@ def topbar(page):
     return f"""<header class="topbar">
   <div class="wrap inner">
     <a class="brand" href="index.html" aria-label="Kousthubh M S, home">
-      <img src="assets/img/ornament/hamsa.webp" alt="" width="52" height="33">
+      <img src="assets/img/tambura-k.png" alt="" width="60" height="60">
       <span class="nm">Kousthubh M S<small lang="kn">ಕೌಸ್ತುಭ್ ಎಂ. ಎಸ್.</small></span>
     </a>
     <nav class="mainnav" aria-label="Main"><ul>{items}</ul></nav>
@@ -214,36 +214,26 @@ def home():
     body += topbar(p)
     body += f"""<main id="main">
 <section class="home-hero">
-  <div class="sky" aria-hidden="true"></div>
-  <div class="vimana" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="vidwan">Vidwan</div>
-      <h1 class="wordmark" aria-label="Kousthubh M S">K<span class="o" aria-hidden="true"><img src="assets/img/ornament/tambura.webp" alt="" width="900" height="303"></span>usthubh<span class="ms">M S</span></h1>
+      <div class="hero-label">Vidwan</div>
+      <h1>Kousthubh <span>M S</span></h1>
       <p class="hero-kn" lang="kn">ಕೌಸ್ತುಭ್ ಎಂ. ಎಸ್.</p>
-      <p class="hero-role">Karnataka classical vocalist from Mysuru. Disciple of Sangeetha Vidwan Dr. R.S. Nandakumar. Teacher, seeker and a voice shaped by bhakti.</p>
-      <div class="air-badge"><span class="dot">{icon("radio")}</span><span><b>Akashavani B High Grade Artist</b><span>All India Radio, Prasar Bharati</span></span></div>
+      <p class="hero-role">Karnataka classical vocalist <span>·</span> Mysuru</p>
+      <p class="hero-bio">Disciple of Sangeetha Vidwan Dr. R. S. Nandakumar<br>Akashavani B High Grade artist</p>
       <div class="hero-actions">
-        <a class="btn" href="about.html">{icon("auto_stories")} Read his journey</a>
+        <a class="btn" href="stage.html">{icon("mic")} Performances</a>
         <a class="btn outline" href="contact.html">{icon("mail")} Invite for a concert</a>
       </div>
     </div>
-    <div class="shrine" aria-label="Portrait of Kousthubh with a tambura, framed like a temple doorway between two carved pillars">
-      <div class="pl l" aria-hidden="true"></div>
-      <div class="doorway">
-        <div class="inner"><img src="assets/img/photos/tambura-portrait.jpg" alt="Kousthubh M S seated with a tambura, wearing a white kurta and a silk angavastra" width="651" height="1014" fetchpriority="high"></div>
-        <span class="deepa l" aria-hidden="true"></span><span class="deepa r" aria-hidden="true"></span>
-      </div>
-      <div class="pl r" aria-hidden="true"></div>
-    </div>
+    <div class="hero-portrait"><img src="assets/img/photos/tambura-portrait.jpg" alt="Kousthubh M S seated with his tambura" width="651" height="1014" fetchpriority="high"></div>
   </div>
-  <div class="plinth-cap"></div>
-  <div class="plinth" role="img" aria-label="Carved elephant frieze"></div>
 </section>
+
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head"><span class="eyebrow">Four carved milestones</span><h2>A voice built on discipline<span class="kn-sub" lang="kn">ಶಿಸ್ತಿನ ಮೇಲೆ ಕಟ್ಟಿದ ಕಂಠ</span></h2></div>
+    <div class="section-head"><span class="eyebrow">Milestones</span><h2>Music and education<span class="kn-sub" lang="kn">ಸಂಗೀತ ಮತ್ತು ಶಿಕ್ಷಣ</span></h2></div>
     <div class="milestones">{ms}</div>
   </div>
 </section>
@@ -625,7 +615,7 @@ def contact():
       <img class="swirl" src="assets/img/ornament/letterhead-swirl.webp" alt="" aria-hidden="true">
       <div class="body">
         <div>
-          <div class="lh-name"><span class="vidwan">Vidwan</span><p class="wordmark lhw" aria-label="Kousthubh M S">K<span class="o" aria-hidden="true"><img src="assets/img/ornament/tambura.webp" alt="" width="900" height="303"></span>usthubh<span class="ms">M S</span></p></div>
+          <div class="lh-name"><span class="vidwan">Vidwan</span><p class="wordmark lhw">Kousthubh <span class="ms">M S</span></p></div>
           <p style="font:500 1.05rem var(--f-ui);color:var(--muted);margin:18px 0 26px">Karnataka Classical Musician<br>Akashavani, All India Radio, Prasar Bharati: B High Grade Artist</p>
           <div class="contact-list">
             <a class="c-item" href="mailto:kousthubms@gmail.com" style="--c:var(--kumkuma)"><span class="ci">{icon("mail")}</span><span><b>kousthubms@gmail.com</b><span>Write anytime</span></span></a>

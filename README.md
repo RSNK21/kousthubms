@@ -8,7 +8,7 @@ A static, multi page site served by GitHub Pages at <https://kousthub.in>.
 
 | File | Page |
 | --- | --- |
-| `index.html` | Home (Mukha Mantapa): temple doorway hero, Rashi Mandapa (12 pillars, 12 swaras) |
+| `index.html` | Home (Mukha Mantapa): tambura portrait and monogram, Rashi Mandapa (12 pillars, 12 swaras) |
 | `about.html` | Journey, told as palm leaf manuscript leaves |
 | `guru-parampara.html` | Teachers, as a lamp pillar lineage |
 | `accolades.html` | 53 honours, laid out as courses of a temple wall, with filters |
